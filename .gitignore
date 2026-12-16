@@ -1,6 +1,12 @@
+# Python virtual environment
 venv/
+
+# Python cache files
 __pycache__/
 *.pyc
+
+# VS Code settings
 .vscode/
+
+# Environment variables
 .env
-Cleaned_Data.csv
