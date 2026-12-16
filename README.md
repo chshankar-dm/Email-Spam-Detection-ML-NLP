@@ -134,5 +134,28 @@ The project includes a raw email dataset named `raw_dataset.csv`, which is used 
 **GitHub Repository:**  
 https://github.com/chshankar-dm/Email-Spam-Detection-ML-NLP
 
----
+
+## Application Screenshots
+
+### 1. Application Home Page
+![Home Page](screenshots/01_home_page.png)
+
+### 2. Sample Email
+![Sample Email](screenshots/02_sample_email_in_gmail.png)
+
+### 3. Non-Spam Prediction
+![Non-Spam Prediction](screenshots/03_non_spam_prediction.png)
+
+### 4. Named Entity Recognition - Non-Spam
+![NER Non-Spam](screenshots/04_named_entity_recognition_non_spam.png)
+
+### 5. Another Sample Email
+![Another Sample Email](screenshots/05_another_sample_email_in_gmail.png)
+
+### 6. Spam Prediction
+![Spam Prediction](screenshots/06_spam_prediction.png)
+
+### 7. Named Entity Recognition - Spam
+![NER Spam](screenshots/07_named_entity_recognition_spam.png)
+
 
