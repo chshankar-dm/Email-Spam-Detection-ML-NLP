@@ -164,39 +164,6 @@ https://github.com/chshankar-dm/Email-Spam-Detection-ML-NLP
 
 Try my deployed application here:
 
-[Click Here to Open My Project]((https://email-spam-detection-ml-nlp-3bp5yva8qrs86z584u3eug.streamlit.app/))
-
-## 💻 Technologies Used
-- Python
-- Streamlit
-- Pandas
-- NumPy
-
-## ⚙️ How to Run Locally
-
-1. Clone this repository:
-   ```bash
-   git clone [(https://github.com/chshankar-dm/Email-Spam-Detection-ML-NLP)]
-   ```
-
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Run the application:
-   ```bash
-   streamlit run app.py
-   ```
-
-
-
-# My Project
-
-## 🚀 Live Demo
-
-Try my deployed application here:
-
 [Click Here to Open My Project](https://email-spam-detection-ml-nlp-3bp5yva8qrs86z584u3eug.streamlit.app/)
 
 ## 💻 Technologies Used
